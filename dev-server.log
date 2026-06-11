@@ -1,0 +1,51 @@
+
+> kemylly-beauty@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+  ▲ Next.js 14.2.5
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 4.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 16.3s (506 modules)
+ GET / 200 in 139ms
+ GET / 200 in 342ms
+ GET / 200 in 385ms
+ GET /?preview=hero-photo 200 in 356ms
+ GET / 200 in 358ms
+ GET / 200 in 353ms
+ GET / 200 in 617ms
+ GET / 200 in 626ms
+ GET / 200 in 636ms
+ GET / 200 in 102ms
+ ✓ Compiled in 1071ms (506 modules)
+ GET / 200 in 202ms
+ GET / 200 in 101ms
+ ✓ Compiled in 1042ms (506 modules)
+ GET / 200 in 223ms
+ GET / 200 in 94ms
+ ✓ Compiled in 1906ms (506 modules)
+ GET / 200 in 219ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1125ms (495 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1268ms
+ GET / 200 in 147ms
+ ✓ Compiled in 981ms (506 modules)
+ GET / 200 in 559ms
+ GET /?preview=hero-photo 200 in 191ms
+ GET / 200 in 191ms
+ GET / 200 in 190ms
+ GET / 200 in 193ms
+ GET / 200 in 195ms
+ GET / 200 in 197ms
+  ▲ Next.js 14.2.5
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.9s (506 modules)
+ GET / 200 in 3241ms
